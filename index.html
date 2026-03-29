@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asif Ali | Assistant Merchandiser Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --text-xs:   clamp(0.75rem,  0.7rem  + 0.25vw, 0.875rem);
+      --text-sm:   clamp(0.875rem, 0.8rem  + 0.35vw, 1rem);
+      --text-base: clamp(1rem,     0.95rem + 0.25vw, 1.125rem);
+      --text-lg:   clamp(1.125rem, 1rem    + 0.75vw, 1.5rem);
+      --text-xl:   clamp(1.5rem,   1.2rem  + 1.25vw, 2.25rem);
+      --text-2xl:  clamp(2rem,     1.2rem  + 2.5vw,  3.5rem);
+      --space-1:  0.25rem;
+      --space-2:  0.5rem;
+      --space-3:  0.75rem;
+      --space-4:  1rem;
+      --space-5:  1.25rem;
+      --space-6:  1.5rem;
+      --space-8:  2rem;
+      --space-10: 2.5rem;
+      --space-12: 3rem;
+      --space-16: 4rem;
+      --radius-sm: 0.375rem;
+      --radius-md: 0.5rem;
+      --radius-lg: 0.75rem;
+      --radius-full: 9999px;
+      --color-bg: #0f172a;
+      --color-surface: #111827;
+      --color-surface-2: #1f2933;
+      --color-primary: #fbbf24;
+      --color-primary-soft: rgba(251, 191, 36, 0.1);
+      --color-border: rgba(148, 163, 184, 0.4);
+      --color-text: #e5e7eb;
+      --color-text-muted: #9ca3af;
+      --shadow-md: 0 18px 45px rgba(15, 23, 42, 0.7);
+      --content-default: 960px;
+      --transition: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    body {
+      min-height: 100vh;
+      font-family: 'Work Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: var(--text-base);
+      background: radial-gradient(circle at top left, #1f2937 0, #020617 40%, #020617 100%);
+      color: var(--color-text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; height: auto; }
+    a { color: var(--color-primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .page-shell {
+      max-width: var(--content-default);
+      margin: 0 auto;
+      padding: var(--space-6) var(--space-4) var(--space-12);
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: var(--space-8);
+      gap: var(--space-4);
+    }
+    .logo-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+    }
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-full);
+      background: radial-gradient(circle at 30% 20%, #facc15, #f59e0b 45%, #92400e 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.8);
+    }
+    .logo-icon svg { width: 22px; height: 22px; color: #0b1120; }
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .logo-text span:first-child {
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      font-size: var(--text-sm);
+    }
+    .logo-text span:last-child {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+    nav {
+      display: flex;
+      gap: var(--space-4);
+      align-items: center;
+      font-size: var(--text-sm);
+    }
+    nav a {
+      color: var(--color-text-muted);
+      text-decoration: none;
+      position: relative;
+      padding-block: var(--space-1);
+    }
+    nav a::after {
+      content: "";
+      position: absolute;
+      inset-inline: 0;
+      bottom: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(to right, #fbbf24, #f97316);
+      transform-origin: center;
+      scale: 0 1;
+      transition: transform var(--transition);
+      transform: scaleX(0);
+    }
+    nav a:hover,
+    nav a:focus-visible {
+      color: var(--color-text);
+    }
+    nav a:hover::after,
+    nav a:focus-visible::after {
+      transform: scaleX(1);
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.1fr);
+      gap: var(--space-8);
+      align-items: center;
+      margin-bottom: var(--space-12);
+    }
+    .hero-copy {
+      position: relative;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      padding: 0.15rem 0.75rem;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      background: radial-gradient(circle at top left, rgba(251, 191, 36, 0.12), rgba(15, 23, 42, 0.9));
+      color: var(--color-text-muted);
+      font-size: var(--text-xs);
+      margin-bottom: var(--space-3);
+    }
+    .eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(to bottom right, #facc15, #f97316);
+      box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.25);
+    }
+    h1 {
+      font-size: var(--text-2xl);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: var(--space-3);
+      font-family: 'Instrument Serif', 'Times New Roman', serif;
+    }
+    .hero-highlight {
+      background: linear-gradient(to right, #facc15, #f97316);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .hero-subtitle {
+      color: var(--color-text-muted);
+      max-width: 38rem;
+      margin-bottom: var(--space-5);
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-4);
+      margin-bottom: var(--space-5);
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+    }
+    .hero-meta span strong {
+      color: var(--color-text);
+      font-weight: 500;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      align-items: center;
+      margin-bottom: var(--space-6);
+    }
+    .btn-primary,
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      padding: 0.65rem 1.4rem;
+      border-radius: var(--radius-full);
+      font-size: var(--text-sm);
+      border: 1px solid transparent;
+      text-decoration: none;
+      transition: background var(--transition), color var(--transition), box-shadow var(--transition), border-color var(--transition), transform var(--transition);
+    }
+    .btn-primary {
+      background: linear-gradient(to right, #fbbf24, #f97316);
+      color: #111827;
+      box-shadow: 0 12px 30px rgba(251, 191, 36, 0.35);
+      font-weight: 600;
+    }
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 45px rgba(251, 191, 36, 0.5);
+    }
+    .btn-ghost {
+      border-color: rgba(148, 163, 184, 0.5);
+      color: var(--color-text-muted);
+      background: radial-gradient(circle at top left, rgba(248, 250, 252, 0.02), rgba(15, 23, 42, 0.96));
+    }
+    .btn-ghost:hover {
+      border-color: rgba(251, 191, 36, 0.6);
+      color: var(--color-text);
+      background: radial-gradient(circle at top left, rgba(251, 191, 36, 0.1), rgba(15, 23, 42, 0.98));
+    }
+    .btn-primary svg,
+    .btn-ghost svg {
+      width: 18px;
+      height: 18px;
+    }
+    .hero-trust {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      align-items: center;
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+    .hero-trust-logos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      align-items: center;
+    }
+    .trust-pill {
+      border-radius: var(--radius-full);
+      padding: 0.25rem 0.8rem;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.95));
+      color: var(--color-text);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .hero-media {
+      position: relative;
+    }
+    .profile-card {
+      background: radial-gradient(circle at top left, rgba(251, 191, 36, 0.10), rgba(15, 23, 42, 0.95));
+      border-radius: 1.75rem;
+      padding: var(--space-5);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    .profile-body {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: var(--space-4);
+      align-items: center;
+    }
+    .profile-photo {
+      width: 96px;
+      height: 96px;
+      border-radius: 1.2rem;
+      overflow: hidden;
+      border: 2px solid rgba(251, 191, 36, 0.75);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.9);
+      background: #f8fafc;
+    }
+    .profile-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .profile-main h2 {
+      font-size: var(--text-lg);
+      margin-bottom: 0.15rem;
+      font-weight: 600;
+    }
+    .profile-role {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-3);
+    }
+    .profile-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: var(--space-3);
+    }
+    .badge {
+      font-size: var(--text-xs);
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      background: rgba(15, 23, 42, 0.75);
+      color: var(--color-text-muted);
+    }
+    .badge--accent {
+      border-color: transparent;
+      background: linear-gradient(to right, rgba(251, 191, 36, 0.18), rgba(249, 115, 22, 0.5));
+      color: #111827;
+      font-weight: 500;
+    }
+    .profile-contact {
+      display: grid;
+      gap: 0.4rem;
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+    .contact-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .contact-row svg {
+      width: 14px;
+      height: 14px;
+      color: #fbbf24;
+    }
+    .profile-footer {
+      margin-top: var(--space-4);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-3);
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+    .profile-stats {
+      display: flex;
+      gap: var(--space-4);
+    }
+    .stat {
+      display: flex;
+      flex-direction: column;
+      gap: 0.05rem;
+    }
+    .stat span:first-child {
+      font-weight: 600;
+      color: var(--color-text);
+    }
+    /* MOVED: floating card is now inline under the profile card instead of overlaying on the right */
+    .floating-card {
+      margin-top: var(--space-4);
+      background: rgba(15, 23, 42, 0.96);
+      border-radius: 1.25rem;
+      padding: var(--space-3);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.9);
+      width: 100%;
+      display: grid;
+      gap: var(--space-2);
+      font-size: var(--text-xs);
+    }
+    .floating-card-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-2);
+      flex-wrap: wrap;
+    }
+    .floating-circle {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #facc15, #f97316);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #111827;
+      font-weight: 600;
+      font-size: 0.75rem;
+    }
+    .progress-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+    .progress-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+    .progress-track {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(31, 41, 55, 0.9);
+      overflow: hidden;
+    }
+    .progress-bar {
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(to right, #fbbf24, #f97316);
+      width: 82%;
+    }
+    .section {
+      margin-bottom: var(--space-12);
+    }
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--space-3);
+      align-items: baseline;
+      margin-bottom: var(--space-4);
+    }
+    .section-title {
+      font-size: var(--text-lg);
+      font-weight: 600;
+    }
+    .section-kicker {
+      font-size: var(--text-xs);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--color-text-muted);
+    }
+    .section-description {
+      font-size: var(--text-sm);
+      color: var(--color-text-muted);
+      max-width: 32rem;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: var(--space-4);
+      font-size: var(--text-xs);
+    }
+    .pill {
+      padding: 0.20rem 0.7rem;
+      border-radius: var(--radius-full);
+      border: 1px solid rgba(148, 163, 184, 0.45);
+      color: var(--color-text-muted);
+      background: rgba(15, 23, 42, 0.85);
+    }
+    .pill--primary {
+      border-color: transparent;
+      background: linear-gradient(to right, rgba(251, 191, 36, 0.3), rgba(249, 115, 22, 0.7));
+      color: #111827;
+      font-weight: 500;
+    }
+    .grid-split {
+      display: grid;
+      gap: var(--space-4);
+    }
+    .experience-card,
+    .skill-card,
+    .education-card,
+    .contact-card {
+      border-radius: 1.25rem;
+      padding: var(--space-4);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.98));
+    }
+    .experience-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+      margin-bottom: var(--space-3);
+    }
+    .experience-title {
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+    }
+    .tag {
+      padding: 0.15rem 0.6rem;
+      border-radius: var(--radius-full);
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+    .skill-columns {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-4);
+      font-size: var(--text-sm);
+    }
+    .skill-group-title {
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+    .skill-list {
+      list-style: none;
+      display: grid;
+      gap: 0.25rem;
+      color: var(--color-text-muted);
+      font-size: var(--text-sm);
+    }
+    .education-items {
+      display: grid;
+      gap: var(--space-3);
+      font-size: var(--text-sm);
+    }
+    .edu-item-title {
+      font-weight: 500;
+    }
+    .edu-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+    }
+    .contact-grid {
+      display: grid;
+      gap: var(--space-3);
+      font-size: var(--text-sm);
+    }
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      padding: 0.55rem 0.9rem;
+      border-radius: var(--radius-full);
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      color: var(--color-text-muted);
+      text-decoration: none;
+    }
+    .contact-link span:first-child {
+      width: 28px;
+      height: 28px;
+      border-radius: var(--radius-full);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(17, 24, 39, 0.9);
+      color: #fbbf24;
+    }
+    .contact-link strong {
+      color: var(--color-text);
+      font-weight: 500;
+    }
+    .availability-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: var(--radius-full);
+      background: rgba(22, 163, 74, 0.08);
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      color: #4ade80;
+      font-size: var(--text-xs);
+      margin-top: var(--space-3);
+    }
+    .availability-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.32);
+    }
+    footer {
+      font-size: var(--text-xs);
+      color: var(--color-text-muted);
+      border-top: 1px solid rgba(31, 41, 55, 0.9);
+      padding-top: var(--space-4);
+      margin-top: var(--space-4);
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+      justify-content: space-between;
+      align-items: center;
+    }
+    footer a { color: var(--color-text-muted); }
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero-media {
+        order: -1;
+      }
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        row-gap: 0.35rem;
+      }
+    }
+    @media (max-width: 640px) {
+      .page-shell {
+        padding-inline: var(--space-4);
+        padding-top: var(--space-5);
+      }
+      .hero {
+        gap: var(--space-6);
+      }
+      .profile-body {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .profile-photo {
+        width: 88px;
+        height: 88px;
+      }
+      .skill-columns {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .section {
+        margin-bottom: var(--space-10);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header>
+      <a href="#top" class="logo-mark">
+        <span class="logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.4" />
+            <path d="M4 9H20" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+            <path d="M7 6L9 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+            <path d="M11 6L13 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+            <path d="M6 13L10 17M10 13L6 17" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span>Asif Ali</span>
+          <span>Assistant Merchandiser</span>
+        </span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Textile &amp; Apparel Merchandising</span>
+          </div>
+          <h1 id="hero-title">Assistant Merchandiser<br><span class="hero-highlight">specialised in woven outerwear &amp; value-added apparel.</span></h1>
+          <p class="hero-subtitle">I support global fashion brands from Bangladesh with on-time product development, smart costing and end-to-end production follow-up across woven coats, blazers, tailoring bottoms and more.</p>
+          <div class="hero-meta">
+            <span><strong>4+ years</strong> in K-tex Industrial Company Ltd.</span>
+            <span><strong>Clients:</strong> Next, ASOS, TK Maxx, Peacocks, TopShop, Jason Merchant.</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn-primary" href="mailto:asif.ngnb@gmail.com">
+              <span>Request collaboration</span>
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M5 12H19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn-ghost" href="#contact">
+              <span>View full contact details</span>
+            </a>
+          </div>
+          <div class="hero-trust" aria-label="Key buyer experience">
+            <span class="trust-pill">Trusted by fashion retailers</span>
+            <div class="hero-trust-logos">
+              <span>Next</span>
+              <span>&middot;</span>
+              <span>ASOS</span>
+              <span>&middot;</span>
+              <span>TK Maxx</span>
+              <span>&middot;</span>
+              <span>TopShop</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <div class="profile-card">
+            <div class="profile-body">
+              <div class="profile-photo">
+                <img src="pic.jpg" alt="Portrait of Asif Ali" width="96" height="96" loading="lazy" />
+              </div>
+              <div class="profile-main">
+                <h2>Md Asif Ali</h2>
+                <p class="profile-role">Assistant Merchandiser · K-tex Industrial Co. Ltd.</p>
+                <div class="profile-badges">
+                  <span class="badge badge--accent">Outerwear · Blazer · Trench coat</span>
+                  <span class="badge">Woven &amp; tailoring bottoms</span>
+                  <span class="badge">Dhaka, Bangladesh</span>
+                </div>
+                <div class="profile-contact">
+                  <div class="contact-row">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M5 4H19C20.1 4 21 4.9 21 6V18C21 19.1 20.1 20 19 20H5C3.9 20 3 19.1 3 18V6C3 4.9 3.9 4 5 4Z" stroke="currentColor" stroke-width="1.5"/>
+                      <path d="M4 7L11.12 11.66C11.67 12.03 12.33 12.03 12.88 11.66L20 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    </svg>
+                    <span>asif.ngnb@gmail.com</span>
+                  </div>
+                  <div class="contact-row">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.27 15.32C15.52 15.07 15.89 14.99 16.22 15.09C17.27 15.41 18.4 15.59 19.5 15.59C19.78 15.59 20 15.81 20 16.09V19.5C20 19.78 19.78 20 19.5 20C12.6 20 7 14.4 7 7.5C7 7.22 7.22 7 7.5 7H10.91C11.19 7 11.41 7.22 11.41 7.5C11.41 8.6 11.59 9.73 11.91 10.78C12.01 11.11 11.93 11.48 11.68 11.73L9.62 13.79" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span>+880 1676 227 891</span>
+                  </div>
+                  <div class="contact-row">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 2C8.13 2 5 5.13 5 9C5 13.25 8.4 17.86 11.06 20.35C11.6 20.86 12.4 20.86 12.94 20.35C15.6 17.86 19 13.25 19 9C19 5.13 15.87 2 12 2Z" stroke="currentColor" stroke-width="1.5"/>
+                      <circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    <span>Dhaka, Bangladesh</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="profile-footer">
+              <div class="profile-stats">
+                <div class="stat">
+                  <span>4+ yrs</span>
+                  <span>RMG experience</span>
+                </div>
+                <div class="stat">
+                  <span>Woven</span>
+                  <span>Outerwear focus</span>
+                </div>
+              </div>
+              <span>Available for collaboration</span>
+            </div>
+
+            <!-- KPI card now sits directly under the profile content -->
+            <div class="floating-card">
+              <div class="floating-card-title">
+                <div>
+                  <div style="font-weight:600;color:var(--color-text);">Development · SMS · Costing</div>
+                  <div style="color:var(--color-text-muted);">End-to-end merchandising ownership</div>
+                </div>
+                <div class="floating-circle">RMG</div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-labels">
+                  <span>On-time deliveries</span>
+                  <span>95%+</span>
+                </div>
+                <div class="progress-track"><div class="progress-bar"></div></div>
+              </div>
+              <div class="progress-row">
+                <div class="progress-labels">
+                  <span>Buyer satisfaction</span>
+                  <span>Long-term accounts</span>
+                </div>
+                <div class="progress-track"><div class="progress-bar" style="width:88%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Experience</p>
+            <h2 id="experience-title" class="section-title">Career in merchandising</h2>
+          </div>
+          <p class="section-description">From product development through shipment, I maintain close coordination with buyers, factories and suppliers to keep woven outerwear programs on time and within agreed costing.</p>
+        </div>
+        <div class="grid-split">
+          <article class="experience-card">
+            <header style="margin-bottom:var(--space-3);">
+              <h3 class="experience-title">Assistant Merchandiser · K-tex Industrial Company Limited</h3>
+              <div class="experience-meta">
+                <span>Dec 2020 – Present</span>
+                <span>&middot;</span>
+                <span>Dhaka, Bangladesh</span>
+                <span>&middot;</span>
+                <span>Factory based role</span>
+              </div>
+            </header>
+            <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:var(--space-3);font-size:var(--text-xs);color:var(--color-text-muted);">
+              <span class="tag">Clients: Next, ASOS, Jason Merchant, TK Maxx, Peacocks, TopShop</span>
+              <span class="tag">Product focus: Blazer, overcoat, trench coat, DB coat, tailoring pants, shorts, shirts, hoodies, trousers, tweed wool coat</span>
+            </div>
+            <ul style="list-style:disc;margin-left:1.3rem;display:grid;gap:0.4rem;font-size:var(--text-sm);color:var(--color-text-muted);">
+              <li>Lead product development, SMS, costing and order follow-up for men's, women's and kids' woven categories.</li>
+              <li>Negotiate FOB prices and terms with buyers and suppliers while protecting factory margin.</li>
+              <li>Coordinate closely with garment technologists, quality and production to ensure samples and bulk meet requirements.</li>
+              <li>Manage T&amp;A, supplier bookings and submissions to keep development and bulk on schedule.</li>
+              <li>Support commercial and shipping teams on import, export and on-time shipment completion.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Skills</p>
+            <h2 id="skills-title" class="section-title">What I bring to your team</h2>
+          </div>
+          <p class="section-description">A blend of merchandising operations, buyer handling and digital skills to manage modern apparel programs with clarity and discipline.</p>
+        </div>
+        <div class="pill-row">
+          <span class="pill pill--primary">Merchandising operations</span>
+          <span class="pill">Business development</span>
+          <span class="pill">Buyer communication</span>
+          <span class="pill">Pricing &amp; cost options</span>
+          <span class="pill">Vendor &amp; mill coordination</span>
+          <span class="pill">T&amp;A follow-up</span>
+        </div>
+        <div class="skill-card">
+          <div class="skill-columns">
+            <div>
+              <h3 class="skill-group-title">Core merchandising</h3>
+              <ul class="skill-list">
+                <li>Product development &amp; sampling</li>
+                <li>SMS handling &amp; approvals</li>
+                <li>FOB costing &amp; negotiation</li>
+                <li>Order &amp; T&amp;A follow-up</li>
+                <li>Production status &amp; risk checks</li>
+                <li>Supplier &amp; mill coordination</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="skill-group-title">Client &amp; communication</h3>
+              <ul class="skill-list">
+                <li>Buyer handling &amp; relationship building</li>
+                <li>Problem solving during development &amp; bulk</li>
+                <li>Pre‑production meeting participation</li>
+                <li>Quality coordination with technical teams</li>
+                <li>Managing buyer visits to the factory</li>
+                <li>Cross‑functional collaboration</li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="skill-group-title">Tools &amp; soft skills</h3>
+              <ul class="skill-list">
+                <li>Microsoft Office &amp; Office 365</li>
+                <li>Gmail &amp; Outlook communication</li>
+                <li>Basic photo &amp; video editing</li>
+                <li>PDF editing &amp; document handling</li>
+                <li>Lead generation &amp; follow‑up</li>
+                <li>Stress tolerance &amp; time management</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section" aria-labelledby="education-title">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Education</p>
+            <h2 id="education-title" class="section-title">Textile &amp; apparel education</h2>
+          </div>
+          <p class="section-description">Grounded in apparel manufacturing and textile engineering to better understand fabric, processes and factory realities.</p>
+        </div>
+        <div class="education-card">
+          <div class="education-items">
+            <div>
+              <div class="edu-item-title">BSc in Apparel Manufacturing &amp; Technology</div>
+              <div class="edu-meta">
+                <span>Fareast International University</span>
+                <span>&middot;</span>
+                <span>CGPA 3.02 / 4.00</span>
+                <span>&middot;</span>
+                <span>Completed 2024</span>
+              </div>
+            </div>
+            <div>
+              <div class="edu-item-title">Diploma in Textile Engineering</div>
+              <div class="edu-meta">
+                <span>Shyamoli Ideal Polytechnic Institute, Dhaka</span>
+                <span>&middot;</span>
+                <span>GPA 3.15 / 4.00</span>
+                <span>&middot;</span>
+                <span>Completed 2017</span>
+              </div>
+            </div>
+            <div>
+              <div class="edu-item-title">SSC (Science)</div>
+              <div class="edu-meta">
+                <span>Naogaon Govt. Technical School and College</span>
+                <span>&middot;</span>
+                <span>GPA 4.40 / 5.00</span>
+                <span>&middot;</span>
+                <span>2012</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Contact</p>
+            <h2 id="contact-title" class="section-title">Let us discuss your next program</h2>
+          </div>
+          <p class="section-description">If you are looking for a detail‑oriented merchandiser in Bangladesh to support woven outerwear or tailored programs, I would be happy to connect.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-grid">
+            <a class="contact-link" href="mailto:asif.ngnb@gmail.com">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M5 4H19C20.1 4 21 4.9 21 6V18C21 19.1 20.1 20 19 20H5C3.9 20 3 19.1 3 18V6C3 4.9 3.9 4 5 4Z" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M4 7L11.12 11.66C11.67 12.03 12.33 12.03 12.88 11.66L20 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span>
+                <strong>Email</strong><br />
+                asif.ngnb@gmail.com
+              </span>
+            </a>
+            <a class="contact-link" href="tel:+8801676227891">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.27 15.32C15.52 15.07 15.89 14.99 16.22 15.09C17.27 15.41 18.4 15.59 19.5 15.59C19.78 15.59 20 15.81 20 16.09V19.5C20 19.78 19.78 20 19.5 20C12.6 20 7 14.4 7 7.5C7 7.22 7.22 7 7.5 7H10.91C11.19 7 11.41 7.22 11.41 7.5C11.41 8.6 11.59 9.73 11.91 10.78C12.01 11.11 11.93 11.48 11.68 11.73L9.62 13.79" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span>
+                <strong>Phone / WhatsApp / Telegram</strong><br />
+                +880 1676 227 891
+              </span>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/asif-ali-292b6b266/" target="_blank" rel="noopener noreferrer">
+              <span>
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M7 17V11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  <circle cx="7" cy="8" r="1" fill="currentColor"/>
+                  <path d="M13 17V13.5C13 12.67 13.67 12 14.5 12V12C15.33 12 16 12.67 16 13.5V17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  <path d="M11 17V11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span>
+                <strong>LinkedIn</strong><br />
+                asif-ali-292b6e6
+              </span>
+            </a>
+            <div class="availability-badge" aria-label="Current availability">
+              <span class="availability-dot"></span>
+              <span>Open to discussions about assistant merchandiser &amp; merchandising roles.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Md Asif Ali. Portfolio designed for textile &amp; apparel merchandising roles.</span>
+      <span>Dhaka, Bangladesh</span>
+    </footer>
+  </div>
+</body>
+</html>
